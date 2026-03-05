@@ -1,0 +1,1 @@
+export { TabControlPage } from './TabControlPage';
